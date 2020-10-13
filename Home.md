@@ -1,5 +1,7 @@
 # Welcome to the AutismITResources wiki!
 
+Remember that this project is designed for beginners. The project aims to create a good design and a proof of concept of the project.
+
 Some general guidelines for the repo can be found here. To begin, you should follow this guideline for commit messages.
 
 ## Commit Messages
